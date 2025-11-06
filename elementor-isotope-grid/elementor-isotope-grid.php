@@ -3,7 +3,7 @@
  * Plugin Name: Elementor Custom Post Grid with Isotope
  * Description: Custom Elementor widget with post selection, category filter and Isotope filtering
  * Version: 1.0.0
- * Author: Your Name
+ * Author: Palash chandra
  * Text Domain: elem-isotope-grid
  */
 
@@ -47,4 +47,5 @@ function create_isotope_grid_assets() {
         mkdir($plugin_dir . 'assets/css', 0755, true);
     }
 }
+
 register_activation_hook(__FILE__, 'create_isotope_grid_assets');
